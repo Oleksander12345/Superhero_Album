@@ -1,0 +1,15 @@
+.header {
+  height: 64px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

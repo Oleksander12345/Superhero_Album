@@ -1,0 +1,81 @@
+.page {
+  min-height: calc(100vh - 64px); /* 64px = висота хедера */
+  padding: 32px;
+  display: flex;
+  align-items: center;            /* вертикально по центру */
+  justify-content: center;        /* горизонтально по центру */
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+}
+
+.pagination {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #cfe7ff;
+  background: white;
+  cursor: pointer;
+  color: black;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+
+  display: grid;
+  place-items: center;
+
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: white;
+  font-size: 34px;
+  line-height: 1;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.fab:hover {
+  transform: translateY(-2px) scale(1.03);
+  filter: brightness(1.05);
+}

@@ -1,0 +1,51 @@
+.grid {
+  margin-top: 12px;
+
+  gap: 14px;
+}
+
+.wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.img {
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+
+  border: 1px solid rgba(255, 80, 80, 0.35);
+  background: rgba(0, 0, 0, 0.45);
+  color: rgba(255, 255, 255, 0.92);
+
+  display: grid;
+  place-items: center;
+
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.deleteBtn:hover {
+  transform: scale(1.05);
+  background: rgba(255, 80, 80, 0.22);
+}
+
+.deleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

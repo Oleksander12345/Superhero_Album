@@ -1,0 +1,303 @@
+.page {
+  padding: 28px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.topBar {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 14px;
+}
+
+.backBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.backBtn:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.header {
+  padding: 18px 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: linear-gradient(90deg, rgba(79, 172, 254, 0.15), rgba(0, 242, 254, 0.08));
+  box-shadow: var(--shadow);
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.phrase {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.block {
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.blockTitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.text {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text);
+}
+
+.imagesBlock {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.noImages {
+  color: var(--muted);
+  padding: 10px 0;
+}
+
+.imagesGrid {
+  margin-top: 12px;
+}
+
+.imgWrap {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  max-width: 400px;
+    margin: auto;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.backBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.backBtn:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.deleteBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 80, 80, 0.35);
+  background: rgba(255, 80, 80, 0.14);
+  color: rgba(255, 255, 255, 0.92);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.deleteBtn:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 80, 80, 0.22);
+}
+
+.deleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.editBtn,
+.saveBtn,
+.cancelBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.editBtn:hover,
+.saveBtn:hover,
+.cancelBtn:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.saveBtn {
+  border-color: rgba(79, 172, 254, 0.45);
+  background: rgba(79, 172, 254, 0.18);
+}
+
+.cancelBtn {
+  opacity: 0.9;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  outline: none;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: rgba(79, 172, 254, 0.55);
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.editHeader {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 900px) {
+  .editHeader {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.imagesHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.imagesActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.fileInput {
+  display: none;
+}
+
+.uploadBtn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(79, 172, 254, 0.45);
+  background: rgba(79, 172, 254, 0.18);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.uploadBtn:hover {
+  transform: translateY(-1px);
+  background: rgba(79, 172, 254, 0.26);
+}
+
+.uploadBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.imgWrap {
+  position: relative; /* потрібно для кнопки ✕ */
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.imgDeleteBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+
+  border: 1px solid rgba(255, 80, 80, 0.35);
+  background: rgba(0, 0, 0, 0.45);
+  color: rgba(255, 255, 255, 0.92);
+
+  display: grid;
+  place-items: center;
+
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.imgDeleteBtn:hover {
+  transform: scale(1.05);
+  background: rgba(255, 80, 80, 0.22);
+}
+
+.imgDeleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
